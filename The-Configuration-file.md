@@ -3,7 +3,7 @@
 Netboot can behave in different behaviors. Depending on which behavior.
 
 
-| typ  | behavior | Description |
+| type  | behavior | Description |
 | ------------- | ------------- |  ------------- |
 | PXEBootstrapServer  | 0  | Generic PXE Boot server |
 | MicrosoftWindowsNT  | 1  | Windows RIS |
@@ -15,11 +15,14 @@ Netboot can behave in different behaviors. Depending on which behavior.
 | WindowsDeploymentServer  | 65534  | Microsoft WDS |
 | ApiTest  | 65535  | PXE API test server| 
 
-* behavior: The behavior of the bootserver
+* ****type:**** type of the bootserver as specified in the PXE specifications.
+* **behavior:** The behavior of the bootserver
 
-You can send additional DHCP options like **251** for a specific behavior.
+**Note** You can also pass additional DHCP options for a specific behavior.
 
 **Note** Microsoft WDS/RIS expects and needs Backslashes (\\)!
+
+### Basic example Configuration file
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
