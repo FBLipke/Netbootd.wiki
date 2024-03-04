@@ -17,10 +17,9 @@ Netboot can behave in different behaviors. Depending on which behavior.
 
 * behavior: The behavior of the bootserver
 
-You can send additional DHCP options like **251** for behavior "1" (Windows RIS). Option 251 is undocumented and can be used to
-advice startrom.com to download a specific NTLDR (oschoice.exe) or option **254** for a specific boot.ini file.
+You can send additional DHCP options like **251** for a specific behavior.
 
-**Note** Microsoft NBPs expects always Backslashes (\\)!
+**Note** Microsoft WDS/RIS expects and needs Backslashes (\\)!
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
